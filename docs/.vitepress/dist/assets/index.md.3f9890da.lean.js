@@ -1,0 +1,1 @@
+import{_ as e,c as t,o as a,a as s}from"./app.8777a19d.js";const b=JSON.parse('{"title":"Welcome to the BattleBits wiki","description":"","frontmatter":{},"headers":[],"relativePath":"index.md"}'),o={name:"index.md"},r=s("",5),i=[r];function l(n,c,d,h,_,p){return a(),t("div",null,i)}const f=e(o,[["render",l]]);export{b as __pageData,f as default};
